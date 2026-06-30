@@ -239,6 +239,7 @@ Generated data and model artifacts are excluded from version control.
 
 | Document | Purpose |
 |----------|---------|
+| [`docs/DEPARTMENT_CORE_MANDATE.md`](docs/DEPARTMENT_CORE_MANDATE.md) | Strategic mandate for LMD Fraud Prevention: infrastructure defense, ROI, low-friction integrity, and OODA operating model |
 | [`docs/OPERATIONAL_RISK.md`](docs/OPERATIONAL_RISK.md) | Human-in-the-loop routing, auditability design, control ownership |
 | [`docs/BUSINESS_IMPACT.md`](docs/BUSINESS_IMPACT.md) | Quantified loss model for 6 attack families, ROI at 3 loss-pool sizes |
 | [`docs/SIGNAL_PRIORITIZATION.md`](docs/SIGNAL_PRIORITIZATION.md) | 3-axis triage framework (yield × FP cost × business impact) for all 25 signals |
